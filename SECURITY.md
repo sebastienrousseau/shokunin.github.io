@@ -4,7 +4,7 @@
 
 This repository holds the source of static-site-generator.com. Report a
 vulnerability in the website, or in Static Site Generator (ssg), which it
-describes, privately to **sebastian.rousseau@gmail.com**, the address in
+describes, privately through [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/shokunin.github.io/security/advisories/new), as
 ssg's [security policy](https://github.com/sebastienrousseau/static-site-generator/security/policy).
 Machine-readable disclosure metadata lives at
 [`/.well-known/security.txt`](.well-known/security.txt) per

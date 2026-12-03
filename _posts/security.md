@@ -52,7 +52,7 @@ current version as the one supported.
 
 ## How do I report a vulnerability?
 
-Email **sebastian.rousseau@gmail.com**, the address in ssg's
+Use [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/shokunin.github.io/security/advisories/new), as ssg's
 [security policy](https://github.com/sebastienrousseau/static-site-generator/security/policy), with a description, steps to
 reproduce and the version affected. Do not open a public issue. The policy
 promises an acknowledgement within 72 hours. Machine-readable contact
